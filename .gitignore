@@ -1,0 +1,17 @@
+# Local databases, exports and development files
+data/
+exports/
+*.sqlite*
+*.db*
+*.csv
+*.json
+*.log
+.env*
+.DS_Store
+__pycache__/
+.venv/
+node_modules/
+.legacy/
+# Original internal pilot material stays on the local machine.
+飞书资产管理试点包/
+飞书资产管理Agent启动方案-*.md
